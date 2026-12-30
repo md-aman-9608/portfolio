@@ -1,4 +1,10 @@
-import { FaEnvelope, FaGithub, FaPhone, FaWhatsapp } from "react-icons/fa6";
+import {
+  FaEnvelope,
+  FaGithub,
+  FaLinkedinIn,
+  FaPhone,
+  FaWhatsapp,
+} from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 import "./styles/SocialIcons.css";
 import { TbNotes } from "react-icons/tb";
@@ -78,6 +84,16 @@ const SocialIcons = () => {
             aria-label="GitHub"
           >
             <FaGithub />
+          </a>
+        </span>
+        <span>
+          <a
+            href="https://www.linkedin.com/in/md-aman-674642459"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+          >
+            <FaLinkedinIn />
           </a>
         </span>
         <span>

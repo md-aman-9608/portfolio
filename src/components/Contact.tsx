@@ -46,6 +46,15 @@ const Contact = () => {
               GitHub <MdArrowOutward />
             </a>
             <a
+              href="https://www.linkedin.com/in/md-aman-674642459"
+              target="_blank"
+              rel="noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              LinkedIn <MdArrowOutward />
+            </a>
+            <a
               href="https://leetcode.com/u/aman9608"
               target="_blank"
               rel="noreferrer"
